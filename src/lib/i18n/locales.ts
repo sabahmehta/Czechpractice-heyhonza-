@@ -530,6 +530,7 @@ const en: LocaleStrings = {
     modelSearchEmpty: "No match",
     modelFree: "Free",
     modelBlurb: {
+      "openrouter/free": "OpenRouter picks an available free model",
       "openai/gpt-4o-mini": "everyday Czech chat — cost-effective",
       "moonshotai/kimi-k2": "longer practice, still cheap",
       "minimax/minimax-m3:free": "short daily chats",
@@ -775,6 +776,7 @@ const cs: LocaleStrings = {
     modelSearchEmpty: "Nic nenašlo",
     modelFree: "Zdarma",
     modelBlurb: {
+      "openrouter/free": "OpenRouter vybere dostupný bezplatný model",
       "openai/gpt-4o-mini": "každodenní čeština — výhodné",
       "moonshotai/kimi-k2": "delší cvičení, pořád levné",
       "minimax/minimax-m3:free": "krátké denní chaty",

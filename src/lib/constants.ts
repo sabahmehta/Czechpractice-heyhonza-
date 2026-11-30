@@ -32,6 +32,7 @@ export const TOPIC_OPTIONS = [
  * and paid models for daily Czech chat. Do not dump the live catalog here.
  */
 export const MODEL_OPTIONS = [
+  { id: "openrouter/free", label: "Automatically choose a free model", free: true },
   { id: "openai/gpt-4o-mini", label: "GPT-4o mini", free: false },
   { id: "moonshotai/kimi-k2", label: "Kimi K2", free: false },
   { id: "minimax/minimax-m3:free", label: "MiniMax M3", free: true },
