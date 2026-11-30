@@ -33,6 +33,7 @@ export const TOPIC_OPTIONS = [
  */
 export const MODEL_OPTIONS = [
   { id: "openrouter/free", label: "Automatically choose a free model", free: true },
+  { id: "nvidia/nemotron-3-ultra-550b-a55b:free", label: "Nemotron 3 Ultra", free: true },
   { id: "openai/gpt-4o-mini", label: "GPT-4o mini", free: false },
   { id: "moonshotai/kimi-k2", label: "Kimi K2", free: false },
   { id: "minimax/minimax-m3:free", label: "MiniMax M3", free: true },
